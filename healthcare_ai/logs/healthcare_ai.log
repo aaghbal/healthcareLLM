@@ -1,0 +1,305 @@
+2025-12-03 17:00:22 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:00:22 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 17:03:30 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:03:30 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 16:03:37 - health_diagnosis.views - ERROR - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:28 - Error initializing ML components: Error loading model or vectorizer: [Errno 2] No such file or directory: 'ml/model.pkl'
+2025-12-03 16:03:37 - health_diagnosis.views - ERROR - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:29 - Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/ml/predict.py", line 13, in __init__
+    self.model = joblib.load(model_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/joblib/numpy_pickle.py", line 735, in load
+    with open(filename, "rb") as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'ml/model.pkl'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py", line 24, in <module>
+    predictor = DiseasePredictor()
+                ^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/ml/predict.py", line 22, in __init__
+    raise Exception(f"Error loading model or vectorizer: {str(e)}")
+Exception: Error loading model or vectorizer: [Errno 2] No such file or directory: 'ml/model.pkl'
+
+2025-12-03 17:04:51 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:04:51 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 16:05:00 - health_diagnosis.views - ERROR - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:28 - Error initializing ML components: Error loading model or vectorizer: [Errno 2] No such file or directory: 'ml/label_encoder.json'
+2025-12-03 16:05:00 - health_diagnosis.views - ERROR - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:29 - Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/ml/predict.py", line 17, in __init__
+    with open(label_encoder_path, 'r') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'ml/label_encoder.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py", line 24, in <module>
+    predictor = DiseasePredictor()
+                ^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/ml/predict.py", line 22, in __init__
+    raise Exception(f"Error loading model or vectorizer: {str(e)}")
+Exception: Error loading model or vectorizer: [Errno 2] No such file or directory: 'ml/label_encoder.json'
+
+2025-12-03 17:06:17 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:06:17 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 16:06:29 - health_diagnosis.views - ERROR - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:28 - Error initializing ML components: Error initializing LLM explainer: The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable
+2025-12-03 16:06:29 - health_diagnosis.views - ERROR - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:29 - Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/ml/llm_explainer.py", line 13, in __init__
+    self.client = OpenAI(api_key=api_key or os.getenv('OPENAI_API_KEY'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/openai/_client.py", line 137, in __init__
+    raise OpenAIError(
+openai.OpenAIError: The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py", line 25, in <module>
+    llm_explainer = LLMExplainer()
+                    ^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/ml/llm_explainer.py", line 19, in __init__
+    raise Exception(f"Error initializing LLM explainer: {str(e)}")
+Exception: Error initializing LLM explainer: The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable
+
+2025-12-03 17:07:11 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:07:11 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 16:07:22 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 17:07:39 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:07:39 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 16:07:49 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 17:08:35 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:08:35 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 17:08:52 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:08:52 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 16:08:53 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:08:53 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 16:08:54 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:09:05 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:12:25 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:12:27 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:12:27 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 16:12:28 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:12:37 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:12:41 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:12:43 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:12:43 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:305 - No local_settings.py found, using default settings
+2025-12-03 16:12:44 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:12:52 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:14:38 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:14:40 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:14:40 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:14:41 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:14:51 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 17:16:50 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:16:50 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:16:52 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:16:52 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:16:53 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:17:02 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:17:15 - django.security.DisallowedHost - ERROR - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/middleware/security.py", line 28, in process_request
+    host = self.redirect_host or request.get_host()
+                                 ^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+2025-12-03 16:17:15 - django.security.DisallowedHost - ERROR - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/middleware/security.py", line 28, in process_request
+    host = self.redirect_host or request.get_host()
+                                 ^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+2025-12-03 16:17:23 - django.security.DisallowedHost - ERROR - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/middleware/security.py", line 28, in process_request
+    host = self.redirect_host or request.get_host()
+                                 ^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+2025-12-03 16:17:23 - django.security.DisallowedHost - ERROR - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/middleware/security.py", line 28, in process_request
+    host = self.redirect_host or request.get_host()
+                                 ^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+2025-12-03 16:18:08 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:18:10 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:18:10 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:18:12 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:18:25 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:18:36 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:18:39 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:18:39 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:18:40 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:18:49 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:18:56 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:18:58 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:18:58 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:18:59 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:19:08 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:19:09 - django.security.DisallowedHost - ERROR - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+2025-12-03 16:19:11 - django.security.DisallowedHost - ERROR - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+2025-12-03 16:20:13 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:20:15 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:20:15 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:20:17 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:20:25 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 17:22:35 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:22:35 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:22:37 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:22:37 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:22:38 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:22:45 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:22:55 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Not Found: /favicon.ico
+2025-12-03 16:23:05 - django.security.csrf - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden (CSRF cookie not set.): /admin/login/
+2025-12-03 16:23:10 - django.security.csrf - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden (CSRF cookie not set.): /admin/login/
+2025-12-03 16:23:43 - django.security.csrf - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden (CSRF cookie not set.): /admin/login/
+2025-12-03 17:24:42 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:24:42 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 17:24:55 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:24:55 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:24:55 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:24:55 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:24:55 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:24:57 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:25:52 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Not Found: /favicon.ico
+2025-12-03 16:26:20 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 17:31:41 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:31:41 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:31:41 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:31:41 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:31:41 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:31:43 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:26 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:33:20 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:33:21 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:33:22 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:33:22 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:33:40 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:33:41 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:33:42 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:33:51 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:34:49 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:34:50 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:34:50 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:36:46 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py changed, reloading.
+2025-12-03 16:36:46 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:36:46 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:36:46 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:36:48 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:28 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:36:59 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py changed, reloading.
+2025-12-03 16:36:59 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:36:59 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:313 - No local_settings.py found, using default settings
+2025-12-03 16:37:00 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:37:01 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:28 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:37:25 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:37:26 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:38:19 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:38:20 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:38:20 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:332 - No local_settings.py found, using default settings
+2025-12-03 16:38:20 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 17:39:27 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 17:39:27 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:332 - No local_settings.py found, using default settings
+2025-12-03 16:39:28 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:39:28 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:332 - No local_settings.py found, using default settings
+2025-12-03 16:39:28 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:39:52 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:39:52 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:39:52 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:332 - No local_settings.py found, using default settings
+2025-12-03 16:39:53 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:40:06 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py changed, reloading.
+2025-12-03 16:40:06 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:40:06 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:329 - No local_settings.py found, using default settings
+2025-12-03 16:40:06 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:40:08 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:28 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:40:25 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:40:26 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Forbidden: /api/predict/
+2025-12-03 16:41:20 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py changed, reloading.
+2025-12-03 16:41:21 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:41:21 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:329 - No local_settings.py found, using default settings
+2025-12-03 16:41:21 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:41:23 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:29 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:41:32 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py changed, reloading.
+2025-12-03 16:41:32 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:41:32 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:329 - No local_settings.py found, using default settings
+2025-12-03 16:41:32 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:41:34 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:29 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:41:53 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:56 - [req_20251203_164153] Received prediction request
+2025-12-03 16:41:53 - health_diagnosis.views - WARNING - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:62 - [req_20251203_164153] Validation failed: {'symptoms': [ErrorDetail(string='Ensure this field has at least 10 characters.', code='min_length')]}
+2025-12-03 16:41:53 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Bad Request: /api/predict/
+2025-12-03 16:42:24 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:56 - [req_20251203_164224] Received prediction request
+2025-12-03 16:42:24 - health_diagnosis.views - WARNING - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:62 - [req_20251203_164224] Validation failed: {'symptoms': [ErrorDetail(string='Ensure this field has at least 10 characters.', code='min_length')]}
+2025-12-03 16:42:24 - django.request - WARNING - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/log.py:246 - Bad Request: /api/predict/
+2025-12-03 16:43:18 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:265 - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/serializers.py changed, reloading.
+2025-12-03 16:43:19 - healthcare_ai.settings - INFO - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:44 - Django settings loaded
+2025-12-03 16:43:19 - healthcare_ai.settings - WARNING - /home/abdo/Desktop/project/healthcare_ai/healthcare_ai/settings.py:329 - No local_settings.py found, using default settings
+2025-12-03 16:43:19 - django.utils.autoreload - INFO - /home/abdo/Desktop/project/healthcare_ai/venv/lib/python3.12/site-packages/django/utils/autoreload.py:667 - Watching for file changes with StatReloader
+2025-12-03 16:43:21 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:29 - Successfully initialized DiseasePredictor and LLMExplainer
+2025-12-03 16:43:39 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:56 - [req_20251203_164339] Received prediction request
+2025-12-03 16:43:39 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:78 - [req_20251203_164339] Making prediction for male with 1 symptoms
+2025-12-03 16:43:39 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:82 - [req_20251203_164339] Prediction successful
+2025-12-03 16:43:39 - health_diagnosis.views - DEBUG - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:87 - [req_20251203_164339] Generating explanation for Influenza
+2025-12-03 16:43:39 - health_diagnosis.views - DEBUG - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:94 - [req_20251203_164339] Explanation generated successfully
+2025-12-03 16:43:39 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:113 - [req_20251203_164339] Request completed successfully
+2025-12-03 16:44:18 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:56 - [req_20251203_164418] Received prediction request
+2025-12-03 16:44:18 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:78 - [req_20251203_164418] Making prediction for male with 4 symptoms
+2025-12-03 16:44:18 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:82 - [req_20251203_164418] Prediction successful
+2025-12-03 16:44:18 - health_diagnosis.views - DEBUG - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:87 - [req_20251203_164418] Generating explanation for Stomach Flu
+2025-12-03 16:44:18 - health_diagnosis.views - DEBUG - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:94 - [req_20251203_164418] Explanation generated successfully
+2025-12-03 16:44:18 - health_diagnosis.views - INFO - /home/abdo/Desktop/project/healthcare_ai/health_diagnosis/views.py:113 - [req_20251203_164418] Request completed successfully

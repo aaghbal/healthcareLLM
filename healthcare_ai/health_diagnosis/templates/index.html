@@ -1,0 +1,257 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h4 class="mb-0"><i class="bi bi-clipboard2-pulse me-2"></i>Symptom Checker</h4>
+            </div>
+            <div class="card-body">
+                <form id="symptomForm">
+                    {% csrf_token %}
+                    <div class="mb-3">
+                        <label for="gender" class="form-label">Gender</label>
+                        <select class="form-select" id="gender" required>
+                            <option value="" selected disabled>Select your gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="symptoms" class="form-label">Describe your symptoms</label>
+                        <textarea class="form-control symptom-input" id="symptoms" rows="4" 
+                                  placeholder="Please describe your symptoms in detail (e.g., headache, fever, cough, etc.)" 
+                                  required></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label for="symptomCount" class="form-label">Number of symptoms</label>
+                        <input type="number" class="form-control" id="symptomCount" min="1" value="1" required>
+                    </div>
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                            <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
+                            Get Diagnosis
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Results Card -->
+        <div class="card result-card" id="resultCard">
+            <div class="card-header">
+                <h4 class="mb-0"><i class="bi bi-clipboard2-check me-2"></i>Diagnosis Results</h4>
+            </div>
+            <div class="card-body">
+                <div id="loading" class="text-center my-4">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="mt-2">Analyzing your symptoms...</p>
+                </div>
+                <div id="results" style="display: none;">
+                    <h5>Most Likely Condition:</h5>
+                    <div class="alert alert-primary" id="topPrediction"></div>
+                    
+                    <h5 class="mt-4">Explanation:</h5>
+                    <div class="alert alert-light" id="explanation"></div>
+                    
+                    <h5 class="mt-4">Other Possible Conditions:</h5>
+                    <div id="otherPredictions"></div>
+                </div>
+                <div id="error" class="alert alert-danger" style="display: none;"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Admin Panel (only show if user is admin) -->
+{% if user.is_authenticated and user.is_staff %}
+<div class="row justify-content-center mt-4">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header bg-warning text-dark">
+                <h4 class="mb-0"><i class="bi bi-gear me-2"></i>Admin Panel</h4>
+            </div>
+            <div class="card-body">
+                <h5>Update Model with New Data</h5>
+                <p>Upload a new Excel file to retrain the model with updated data.</p>
+                <form id="trainModelForm" enctype="multipart/form-data">
+                    {% csrf_token %}
+                    <div class="input-group mb-3">
+                        <input type="file" class="form-control" id="trainingFile" accept=".xlsx,.xls" required>
+                        <button class="btn btn-warning" type="submit" id="trainBtn">
+                            <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
+                            Train Model
+                        </button>
+                    </div>
+                </form>
+                <div id="trainingResult" class="mt-3"></div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block extra_js %}
+<script>
+$(document).ready(function() {
+    // Handle symptom form submission
+    $('#symptomForm').on('submit', function(e) {
+        e.preventDefault();
+        
+        // Show loading state
+        $('#submitBtn').prop('disabled', true);
+        $('.spinner-border', '#submitBtn').show();
+        $('#resultCard').show();
+        $('#loading').show();
+        $('#results').hide();
+        $('#error').hide();
+        
+        // Get form data
+        const formData = {
+            gender: $('#gender').val(),
+            symptoms: $('#symptoms').val(),
+            symptom_count: parseInt($('#symptomCount').val())
+        };
+        
+        // Make API request
+        $.ajax({
+            url: '/api/predict/',
+            type: 'POST',
+            data: JSON.stringify(formData),
+            contentType: 'application/json',
+            headers: {
+                'X-CSRFToken': $('[name=csrfmiddlewaretoken]').val()
+            },
+            success: function(response) {
+                // Update UI with results
+                const pred = response.prediction.top_prediction;
+                $('#topPrediction').html(`
+                    <h4>${pred.disease}</h4>
+                    <div class="progress mt-2" style="height: 20px;">
+                        <div class="progress-bar" role="progressbar" 
+                             style="width: ${pred.probability}%" 
+                             aria-valuenow="${pred.probability}" 
+                             aria-valuemin="0" 
+                             aria-valuemax="100">
+                            ${pred.probability}% Confidence
+                        </div>
+                    </div>
+                `);
+                
+                // Show explanation
+                $('#explanation').html(response.explanation.replace(/\n/g, '<br>'));
+                
+                // Show other predictions if available
+                const otherPreds = response.prediction.other_predictions || [];
+                let otherHtml = '';
+                if (otherPreds.length > 0) {
+                    otherHtml = '<div class="list-group">';
+                    otherPreds.forEach(p => {
+                        otherHtml += `
+                            <div class="list-group-item">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span>${p.disease}</span>
+                                    <span class="badge bg-primary rounded-pill">${p.probability}%</span>
+                                </div>
+                            </div>`;
+                    });
+                    otherHtml += '</div>';
+                } else {
+                    otherHtml = '<p>No other significant predictions.</p>';
+                }
+                $('#otherPredictions').html(otherHtml);
+                
+                // Show results
+                $('#loading').hide();
+                $('#results').fadeIn();
+            },
+            error: function(xhr) {
+                let errorMsg = 'An error occurred while processing your request.';
+                if (xhr.responseJSON && xhr.responseJSON.error) {
+                    errorMsg = xhr.responseJSON.error;
+                }
+                $('#error').text(errorMsg).fadeIn();
+                $('#loading').hide();
+            },
+            complete: function() {
+                // Reset button state
+                $('#submitBtn').prop('disabled', false);
+                $('.spinner-border', '#submitBtn').hide();
+            }
+        });
+    });
+    
+    // Handle model training form submission (admin only)
+    $('#trainModelForm').on('submit', function(e) {
+        e.preventDefault();
+        
+        const fileInput = $('#trainingFile')[0];
+        if (!fileInput.files.length) {
+            alert('Please select a file to upload.');
+            return;
+        }
+        
+        const formData = new FormData();
+        formData.append('file', fileInput.files[0]);
+        
+        // Show loading state
+        const $trainBtn = $('#trainBtn');
+        $trainBtn.prop('disabled', true);
+        $('.spinner-border', $trainBtn).show();
+        $('#trainingResult').html('').removeClass('alert-danger alert-success');
+        
+        // Make API request
+        $.ajax({
+            url: '/api/train/',
+            type: 'POST',
+            data: formData,
+            processData: false,
+            contentType: false,
+            headers: {
+                'X-CSRFToken': $('[name=csrfmiddlewaretoken]').val()
+            },
+            success: function(response) {
+                $('#trainingResult')
+                    .addClass('alert alert-success')
+                    .html(`
+                        <h5><i class="bi bi-check-circle-fill"></i> Model Trained Successfully!</h5>
+                        <p>Accuracy: ${(response.accuracy * 100).toFixed(2)}%</p>
+                        <pre>${response.report}</pre>
+                    `);
+                // Reset file input
+                $('#trainingFile').val('');
+            },
+            error: function(xhr) {
+                let errorMsg = 'An error occurred while training the model.';
+                if (xhr.responseJSON && xhr.responseJSON.error) {
+                    errorMsg = xhr.responseJSON.error;
+                }
+                $('#trainingResult')
+                    .addClass('alert alert-danger')
+                    .text(errorMsg);
+            },
+            complete: function() {
+                $trainBtn.prop('disabled', false);
+                $('.spinner-border', $trainBtn).hide();
+            }
+        });
+    });
+    
+    // Auto-calculate symptom count
+    $('#symptoms').on('input', function() {
+        const text = $(this).val().trim();
+        if (text) {
+            // Count symptoms by splitting on commas, semicolons, or newlines
+            const count = text.split(/[,\n;]+/).filter(s => s.trim().length > 0).length;
+            $('#symptomCount').val(count || 1);
+        } else {
+            $('#symptomCount').val(1);
+        }
+    });
+});
+</script>
+{% endblock %}

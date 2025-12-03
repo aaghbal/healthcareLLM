@@ -1,0 +1,1001 @@
+gender,symptoms,symptom_count,disease,gender_encoded
+female,"sneezing, sore throat",2,Common Cold,1
+male,"cough, runny nose",2,Common Cold,0
+male,"runny nose, cough",2,Common Cold,0
+male,"congestion, cough",2,Common Cold,0
+female,"sneezing, runny nose, congestion",3,Common Cold,1
+female,"cough, runny nose",2,Common Cold,1
+female,"sneezing, sore throat, cough, congestion",4,Common Cold,1
+female,"cough, runny nose, congestion, sore throat",4,Common Cold,1
+male,"cough, runny nose, sore throat",3,Common Cold,0
+male,"congestion, cough, runny nose, sore throat",4,Common Cold,0
+female,"cough, sore throat",2,Common Cold,1
+male,"cough, congestion, sore throat",3,Common Cold,0
+male,"congestion, sneezing, cough, runny nose",4,Common Cold,0
+male,"cough, sore throat, runny nose",3,Common Cold,0
+female,"cough, congestion",2,Common Cold,1
+female,"cough, runny nose, sore throat",3,Common Cold,1
+female,"sore throat, runny nose, sneezing",3,Common Cold,1
+female,"congestion, cough, runny nose",3,Common Cold,1
+male,"sneezing, runny nose",2,Common Cold,0
+female,"cough, runny nose, sore throat, sneezing",4,Common Cold,1
+male,"sore throat, cough, sneezing",3,Common Cold,0
+male,"runny nose, sneezing, sore throat",3,Common Cold,0
+female,"runny nose, sneezing, cough, congestion",4,Common Cold,1
+female,"congestion, cough",2,Common Cold,1
+female,"runny nose, sneezing, sore throat",3,Common Cold,1
+male,"congestion, sore throat, runny nose, sneezing",4,Common Cold,0
+female,"cough, congestion, sneezing",3,Common Cold,1
+male,"sore throat, sneezing, cough",3,Common Cold,0
+female,"sore throat, sneezing, runny nose, cough",4,Common Cold,1
+female,"runny nose, congestion, cough, sore throat",4,Common Cold,1
+male,"sore throat, cough",2,Common Cold,0
+female,"sore throat, runny nose, cough",3,Common Cold,1
+female,"sore throat, sneezing, runny nose",3,Common Cold,1
+male,"congestion, cough, sneezing",3,Common Cold,0
+male,"sore throat, cough, sneezing, congestion",4,Common Cold,0
+male,"sore throat, congestion, sneezing, cough",4,Common Cold,0
+female,"cough, sneezing, runny nose, sore throat",4,Common Cold,1
+male,"runny nose, cough, sore throat",3,Common Cold,0
+male,"sore throat, sneezing, congestion",3,Common Cold,0
+female,"sore throat, congestion, cough",3,Common Cold,1
+female,"sore throat, cough, runny nose",3,Common Cold,1
+female,"sneezing, congestion, sore throat, runny nose",4,Common Cold,1
+female,"sneezing, sore throat",2,Common Cold,1
+male,"cough, sore throat, runny nose",3,Common Cold,0
+female,"congestion, sore throat, cough, runny nose",4,Common Cold,1
+female,"sneezing, cough, sore throat",3,Common Cold,1
+female,"congestion, sneezing, runny nose, sore throat",4,Common Cold,1
+male,"congestion, sore throat, sneezing",3,Common Cold,0
+female,"cough, sore throat, runny nose, congestion",4,Common Cold,1
+female,"congestion, runny nose, cough, sore throat",4,Common Cold,1
+male,"cough, runny nose, sneezing",3,Common Cold,0
+female,"congestion, sneezing, sore throat",3,Common Cold,1
+female,"congestion, sneezing, sore throat",3,Common Cold,1
+female,"runny nose, congestion, cough",3,Common Cold,1
+female,"cough, runny nose, sneezing, congestion",4,Common Cold,1
+male,"runny nose, congestion, sneezing",3,Common Cold,0
+female,"cough, sneezing, congestion, sore throat",4,Common Cold,1
+male,"cough, sore throat, sneezing, congestion",4,Common Cold,0
+female,"congestion, sore throat",2,Common Cold,1
+female,"sneezing, cough, sore throat, congestion",4,Common Cold,1
+female,"congestion, runny nose, sneezing",3,Common Cold,1
+female,"cough, runny nose, congestion",3,Common Cold,1
+male,"cough, sore throat, runny nose, congestion",4,Common Cold,0
+female,"sore throat, runny nose, congestion",3,Common Cold,1
+female,"sore throat, congestion, cough, runny nose",4,Common Cold,1
+male,"cough, sore throat, runny nose",3,Common Cold,0
+male,"cough, congestion, runny nose",3,Common Cold,0
+male,"cough, sore throat, runny nose, sneezing",4,Common Cold,0
+female,"cough, runny nose",2,Common Cold,1
+male,"cough, sore throat, congestion, runny nose",4,Common Cold,0
+female,"cough, congestion, runny nose",3,Common Cold,1
+male,"congestion, runny nose, sneezing",3,Common Cold,0
+female,"cough, sore throat, congestion",3,Common Cold,1
+female,"sore throat, congestion, runny nose, cough",4,Common Cold,1
+female,"congestion, sneezing, sore throat, cough",4,Common Cold,1
+female,"cough, congestion",2,Common Cold,1
+female,"congestion, sneezing, cough",3,Common Cold,1
+female,"sneezing, runny nose",2,Common Cold,1
+female,"sneezing, runny nose",2,Common Cold,1
+male,"cough, sore throat",2,Common Cold,0
+male,"congestion, cough",2,Common Cold,0
+female,"congestion, sore throat",2,Common Cold,1
+female,"cough, congestion",2,Common Cold,1
+male,"runny nose, sore throat",2,Common Cold,0
+female,"runny nose, cough, sneezing, congestion",4,Common Cold,1
+female,"cough, sore throat, runny nose",3,Common Cold,1
+male,"congestion, sneezing, cough",3,Common Cold,0
+male,"runny nose, cough, sore throat",3,Common Cold,0
+female,"sneezing, sore throat, congestion, cough",4,Common Cold,1
+male,"cough, sneezing, congestion",3,Common Cold,0
+male,"congestion, sneezing",2,Common Cold,0
+male,"sore throat, sneezing, congestion",3,Common Cold,0
+male,"sneezing, cough",2,Common Cold,0
+male,"runny nose, sore throat, sneezing, cough",4,Common Cold,0
+male,"runny nose, congestion",2,Common Cold,0
+female,"cough, runny nose, sore throat, sneezing",4,Common Cold,1
+male,"sore throat, sneezing, congestion, cough",4,Common Cold,0
+male,"congestion, runny nose",2,Common Cold,0
+male,"sneezing, congestion, cough, sore throat",4,Common Cold,0
+female,"sore throat, sneezing",2,Common Cold,1
+male,"sore throat, muscle aches, fatigue",3,Influenza,0
+male,"fatigue, cough, sore throat",3,Influenza,0
+female,"headache, sore throat, fever, cough",4,Influenza,1
+female,"fever, headache, muscle aches, sore throat",4,Influenza,1
+female,"fever, headache",2,Influenza,1
+female,"fatigue, fever",2,Influenza,1
+female,"headache, muscle aches, fever, cough",4,Influenza,1
+male,"sore throat, muscle aches, headache, fever",4,Influenza,0
+male,"fatigue, cough, muscle aches",3,Influenza,0
+male,"fever, muscle aches",2,Influenza,0
+male,"headache, muscle aches, fatigue, sore throat",4,Influenza,0
+female,"fever, fatigue, muscle aches",3,Influenza,1
+male,"fatigue, cough, muscle aches, fever",4,Influenza,0
+male,"headache, fever, sore throat",3,Influenza,0
+male,"headache, fever, muscle aches",3,Influenza,0
+female,"sore throat, headache",2,Influenza,1
+male,"fever, cough, muscle aches, headache",4,Influenza,0
+female,"fever, headache, fatigue, cough",4,Influenza,1
+male,"fatigue, muscle aches",2,Influenza,0
+female,"sore throat, muscle aches",2,Influenza,1
+female,"cough, sore throat, muscle aches",3,Influenza,1
+male,"cough, fatigue",2,Influenza,0
+male,"cough, fever",2,Influenza,0
+male,"cough, fever, fatigue, headache",4,Influenza,0
+female,"sore throat, fatigue, muscle aches, headache",4,Influenza,1
+female,"cough, sore throat",2,Influenza,1
+female,"fever, muscle aches, fatigue",3,Influenza,1
+female,"cough, fatigue, muscle aches",3,Influenza,1
+male,"muscle aches, sore throat, cough, headache",4,Influenza,0
+female,"fever, fatigue, headache, sore throat",4,Influenza,1
+female,"fever, cough, muscle aches",3,Influenza,1
+female,"headache, muscle aches",2,Influenza,1
+female,"sore throat, fever, fatigue",3,Influenza,1
+male,"headache, fatigue, cough, sore throat",4,Influenza,0
+female,"cough, headache, fever",3,Influenza,1
+male,"headache, muscle aches, cough",3,Influenza,0
+male,"sore throat, muscle aches",2,Influenza,0
+female,"sore throat, cough, fever, fatigue",4,Influenza,1
+female,"headache, cough, muscle aches",3,Influenza,1
+female,"sore throat, headache",2,Influenza,1
+male,"muscle aches, cough, headache",3,Influenza,0
+male,"muscle aches, fatigue, headache, cough",4,Influenza,0
+female,"muscle aches, fatigue, sore throat, fever",4,Influenza,1
+female,"headache, sore throat",2,Influenza,1
+male,"cough, fatigue",2,Influenza,0
+female,"fever, sore throat, cough",3,Influenza,1
+male,"fever, headache, sore throat, fatigue",4,Influenza,0
+female,"muscle aches, fever, headache",3,Influenza,1
+male,"muscle aches, fever",2,Influenza,0
+female,"cough, fatigue",2,Influenza,1
+male,"sore throat, headache, cough",3,Influenza,0
+female,"muscle aches, cough",2,Influenza,1
+female,"fatigue, muscle aches, cough",3,Influenza,1
+female,"cough, sore throat, fatigue",3,Influenza,1
+male,"fever, cough",2,Influenza,0
+female,"cough, muscle aches",2,Influenza,1
+male,"headache, cough, sore throat, fever",4,Influenza,0
+male,"sore throat, fatigue",2,Influenza,0
+male,"headache, muscle aches, fever, sore throat",4,Influenza,0
+male,"sore throat, headache, fatigue",3,Influenza,0
+male,"sore throat, headache, muscle aches",3,Influenza,0
+female,"sore throat, headache, muscle aches",3,Influenza,1
+female,"sore throat, fever, fatigue",3,Influenza,1
+female,"headache, sore throat",2,Influenza,1
+male,"cough, muscle aches",2,Influenza,0
+male,"fever, fatigue, cough, muscle aches",4,Influenza,0
+male,"headache, fever, cough",3,Influenza,0
+male,"fever, headache",2,Influenza,0
+female,"fatigue, cough, muscle aches, fever",4,Influenza,1
+male,"fatigue, fever, muscle aches",3,Influenza,0
+female,"headache, fatigue, cough, fever",4,Influenza,1
+female,"muscle aches, fever, sore throat, fatigue",4,Influenza,1
+male,"fatigue, muscle aches",2,Influenza,0
+female,"fever, headache, muscle aches",3,Influenza,1
+female,"muscle aches, headache",2,Influenza,1
+female,"muscle aches, headache, cough",3,Influenza,1
+male,"fatigue, fever, sore throat, headache",4,Influenza,0
+male,"sore throat, fatigue, fever, muscle aches",4,Influenza,0
+male,"sore throat, fever, muscle aches",3,Influenza,0
+male,"fever, fatigue, cough, muscle aches",4,Influenza,0
+male,"fatigue, muscle aches",2,Influenza,0
+male,"muscle aches, sore throat, fever",3,Influenza,0
+male,"fever, muscle aches, sore throat, headache",4,Influenza,0
+female,"sore throat, fatigue, headache",3,Influenza,1
+female,"fever, muscle aches, headache",3,Influenza,1
+female,"fever, fatigue, sore throat",3,Influenza,1
+male,"fever, headache, sore throat",3,Influenza,0
+female,"muscle aches, sore throat, cough, fever",4,Influenza,1
+male,"sore throat, fatigue, cough, fever",4,Influenza,0
+female,"muscle aches, fever",2,Influenza,1
+male,"fatigue, headache, sore throat",3,Influenza,0
+male,"fatigue, cough",2,Influenza,0
+female,"cough, fatigue, fever",3,Influenza,1
+male,"sore throat, fever",2,Influenza,0
+male,"cough, muscle aches, sore throat",3,Influenza,0
+female,"cough, fever, fatigue",3,Influenza,1
+female,"muscle aches, fever, fatigue",3,Influenza,1
+female,"fatigue, fever, headache",3,Influenza,1
+male,"headache, muscle aches, fever",3,Influenza,0
+female,"cough, muscle aches",2,Influenza,1
+male,"itchy eyes, sneezing, watery eyes",3,Allergies,0
+female,"sneezing, watery eyes, congestion",3,Allergies,1
+female,"sneezing, congestion, itchy eyes",3,Allergies,1
+female,"congestion, sneezing",2,Allergies,1
+female,"congestion, runny nose",2,Allergies,1
+female,"itchy eyes, watery eyes, congestion",3,Allergies,1
+male,"watery eyes, runny nose, sneezing",3,Allergies,0
+female,"runny nose, watery eyes",2,Allergies,1
+female,"congestion, runny nose",2,Allergies,1
+male,"itchy eyes, congestion, runny nose, sneezing",4,Allergies,0
+female,"itchy eyes, congestion",2,Allergies,1
+male,"runny nose, sneezing, itchy eyes",3,Allergies,0
+female,"congestion, watery eyes, itchy eyes, sneezing",4,Allergies,1
+male,"itchy eyes, sneezing",2,Allergies,0
+female,"congestion, sneezing, runny nose",3,Allergies,1
+female,"sneezing, congestion, watery eyes, itchy eyes",4,Allergies,1
+male,"watery eyes, congestion, sneezing",3,Allergies,0
+female,"watery eyes, sneezing",2,Allergies,1
+female,"watery eyes, sneezing",2,Allergies,1
+male,"runny nose, watery eyes, congestion",3,Allergies,0
+male,"watery eyes, itchy eyes, sneezing",3,Allergies,0
+male,"sneezing, congestion",2,Allergies,0
+male,"sneezing, watery eyes, itchy eyes",3,Allergies,0
+male,"watery eyes, itchy eyes, sneezing",3,Allergies,0
+female,"congestion, sneezing, runny nose, itchy eyes",4,Allergies,1
+female,"sneezing, itchy eyes, runny nose",3,Allergies,1
+female,"watery eyes, itchy eyes, congestion",3,Allergies,1
+male,"itchy eyes, sneezing, runny nose",3,Allergies,0
+female,"runny nose, itchy eyes, sneezing",3,Allergies,1
+male,"congestion, runny nose, watery eyes",3,Allergies,0
+female,"itchy eyes, runny nose",2,Allergies,1
+female,"itchy eyes, runny nose",2,Allergies,1
+male,"watery eyes, sneezing, congestion",3,Allergies,0
+female,"watery eyes, sneezing, itchy eyes, runny nose",4,Allergies,1
+female,"watery eyes, runny nose",2,Allergies,1
+female,"watery eyes, congestion",2,Allergies,1
+male,"runny nose, itchy eyes, congestion, watery eyes",4,Allergies,0
+male,"congestion, sneezing, runny nose, watery eyes",4,Allergies,0
+female,"watery eyes, runny nose, sneezing",3,Allergies,1
+female,"itchy eyes, watery eyes, runny nose",3,Allergies,1
+male,"sneezing, itchy eyes, congestion",3,Allergies,0
+female,"itchy eyes, runny nose, watery eyes, sneezing",4,Allergies,1
+female,"sneezing, runny nose",2,Allergies,1
+male,"runny nose, sneezing, itchy eyes, congestion",4,Allergies,0
+female,"runny nose, itchy eyes, congestion",3,Allergies,1
+male,"congestion, sneezing, runny nose, watery eyes",4,Allergies,0
+male,"runny nose, watery eyes",2,Allergies,0
+male,"itchy eyes, sneezing, congestion, watery eyes",4,Allergies,0
+male,"sneezing, itchy eyes, runny nose, watery eyes",4,Allergies,0
+male,"itchy eyes, sneezing",2,Allergies,0
+female,"sneezing, itchy eyes, runny nose",3,Allergies,1
+female,"sneezing, watery eyes",2,Allergies,1
+female,"sneezing, runny nose",2,Allergies,1
+female,"watery eyes, sneezing",2,Allergies,1
+female,"sneezing, watery eyes, itchy eyes, runny nose",4,Allergies,1
+female,"congestion, itchy eyes",2,Allergies,1
+male,"sneezing, congestion, watery eyes, runny nose",4,Allergies,0
+female,"itchy eyes, runny nose, sneezing",3,Allergies,1
+female,"watery eyes, runny nose, itchy eyes, congestion",4,Allergies,1
+male,"sneezing, congestion, itchy eyes",3,Allergies,0
+male,"itchy eyes, congestion, runny nose, sneezing",4,Allergies,0
+male,"sneezing, watery eyes, runny nose",3,Allergies,0
+female,"watery eyes, sneezing",2,Allergies,1
+female,"watery eyes, congestion, sneezing",3,Allergies,1
+female,"itchy eyes, runny nose, watery eyes",3,Allergies,1
+female,"runny nose, sneezing, itchy eyes, congestion",4,Allergies,1
+female,"runny nose, sneezing",2,Allergies,1
+female,"runny nose, sneezing, itchy eyes, watery eyes",4,Allergies,1
+female,"watery eyes, congestion",2,Allergies,1
+female,"congestion, watery eyes, runny nose, itchy eyes",4,Allergies,1
+male,"watery eyes, sneezing, itchy eyes",3,Allergies,0
+male,"itchy eyes, runny nose",2,Allergies,0
+male,"congestion, sneezing",2,Allergies,0
+male,"runny nose, congestion, itchy eyes",3,Allergies,0
+male,"congestion, sneezing",2,Allergies,0
+male,"runny nose, congestion",2,Allergies,0
+female,"congestion, watery eyes",2,Allergies,1
+female,"runny nose, congestion",2,Allergies,1
+female,"congestion, watery eyes, runny nose, sneezing",4,Allergies,1
+male,"congestion, watery eyes",2,Allergies,0
+male,"congestion, sneezing, watery eyes, runny nose",4,Allergies,0
+female,"watery eyes, sneezing, congestion",3,Allergies,1
+female,"congestion, itchy eyes",2,Allergies,1
+female,"itchy eyes, watery eyes, sneezing",3,Allergies,1
+female,"runny nose, itchy eyes, congestion, sneezing",4,Allergies,1
+female,"congestion, itchy eyes",2,Allergies,1
+female,"sneezing, itchy eyes",2,Allergies,1
+female,"watery eyes, runny nose, sneezing",3,Allergies,1
+female,"itchy eyes, watery eyes, sneezing, runny nose",4,Allergies,1
+female,"congestion, watery eyes",2,Allergies,1
+male,"sneezing, runny nose, watery eyes",3,Allergies,0
+female,"runny nose, sneezing",2,Allergies,1
+female,"runny nose, itchy eyes",2,Allergies,1
+female,"watery eyes, runny nose",2,Allergies,1
+female,"congestion, watery eyes, itchy eyes",3,Allergies,1
+female,"runny nose, congestion, sneezing, watery eyes",4,Allergies,1
+female,"itchy eyes, sneezing, congestion",3,Allergies,1
+male,"watery eyes, itchy eyes, runny nose",3,Allergies,0
+male,"sneezing, congestion, itchy eyes, runny nose",4,Allergies,0
+male,"congestion, runny nose, itchy eyes",3,Allergies,0
+male,"sensitivity to light, severe headache",2,Migraine,0
+female,"sensitivity to sound, sensitivity to light, nausea, severe headache",4,Migraine,1
+female,"sensitivity to sound, sensitivity to light, severe headache, nausea",4,Migraine,1
+male,"severe headache, sensitivity to sound",2,Migraine,0
+female,"sensitivity to sound, sensitivity to light, severe headache, nausea",4,Migraine,1
+female,"severe headache, sensitivity to light, nausea",3,Migraine,1
+male,"sensitivity to sound, sensitivity to light",2,Migraine,0
+female,"sensitivity to light, sensitivity to sound, nausea",3,Migraine,1
+female,"nausea, sensitivity to light, sensitivity to sound, severe headache",4,Migraine,1
+female,"nausea, severe headache, sensitivity to light, sensitivity to sound",4,Migraine,1
+female,"severe headache, nausea, sensitivity to light",3,Migraine,1
+male,"sensitivity to sound, sensitivity to light",2,Migraine,0
+male,"nausea, severe headache, sensitivity to light",3,Migraine,0
+female,"sensitivity to light, severe headache, nausea",3,Migraine,1
+female,"severe headache, nausea",2,Migraine,1
+female,"sensitivity to light, severe headache",2,Migraine,1
+female,"sensitivity to light, severe headache, nausea",3,Migraine,1
+female,"sensitivity to light, nausea, severe headache",3,Migraine,1
+female,"sensitivity to light, severe headache, sensitivity to sound",3,Migraine,1
+male,"severe headache, sensitivity to light, sensitivity to sound, nausea",4,Migraine,0
+male,"sensitivity to sound, severe headache",2,Migraine,0
+female,"nausea, sensitivity to light, sensitivity to sound",3,Migraine,1
+female,"sensitivity to light, severe headache",2,Migraine,1
+male,"sensitivity to sound, severe headache, sensitivity to light",3,Migraine,0
+female,"severe headache, sensitivity to sound",2,Migraine,1
+female,"severe headache, sensitivity to sound",2,Migraine,1
+female,"sensitivity to light, sensitivity to sound",2,Migraine,1
+female,"sensitivity to sound, sensitivity to light",2,Migraine,1
+male,"nausea, severe headache",2,Migraine,0
+female,"sensitivity to sound, nausea",2,Migraine,1
+male,"severe headache, nausea, sensitivity to sound, sensitivity to light",4,Migraine,0
+female,"severe headache, nausea",2,Migraine,1
+female,"sensitivity to light, sensitivity to sound, nausea",3,Migraine,1
+female,"sensitivity to sound, sensitivity to light, nausea, severe headache",4,Migraine,1
+male,"nausea, severe headache",2,Migraine,0
+female,"sensitivity to sound, nausea, severe headache, sensitivity to light",4,Migraine,1
+female,"nausea, sensitivity to sound",2,Migraine,1
+male,"sensitivity to sound, nausea, severe headache, sensitivity to light",4,Migraine,0
+female,"nausea, sensitivity to sound",2,Migraine,1
+female,"sensitivity to sound, nausea, sensitivity to light",3,Migraine,1
+female,"sensitivity to light, severe headache",2,Migraine,1
+female,"sensitivity to sound, severe headache, sensitivity to light, nausea",4,Migraine,1
+female,"nausea, sensitivity to light, severe headache, sensitivity to sound",4,Migraine,1
+female,"severe headache, sensitivity to light, nausea, sensitivity to sound",4,Migraine,1
+male,"severe headache, sensitivity to sound, sensitivity to light",3,Migraine,0
+male,"severe headache, nausea, sensitivity to sound",3,Migraine,0
+female,"sensitivity to sound, severe headache, nausea, sensitivity to light",4,Migraine,1
+female,"sensitivity to sound, severe headache",2,Migraine,1
+male,"severe headache, nausea, sensitivity to sound, sensitivity to light",4,Migraine,0
+female,"nausea, sensitivity to sound, sensitivity to light",3,Migraine,1
+male,"severe headache, sensitivity to light, nausea",3,Migraine,0
+female,"nausea, sensitivity to sound, severe headache, sensitivity to light",4,Migraine,1
+male,"sensitivity to light, severe headache, sensitivity to sound, nausea",4,Migraine,0
+female,"nausea, severe headache, sensitivity to sound, sensitivity to light",4,Migraine,1
+female,"nausea, severe headache, sensitivity to light",3,Migraine,1
+male,"sensitivity to light, severe headache, sensitivity to sound",3,Migraine,0
+male,"sensitivity to light, nausea, severe headache",3,Migraine,0
+female,"sensitivity to sound, severe headache, sensitivity to light",3,Migraine,1
+female,"nausea, sensitivity to light",2,Migraine,1
+female,"severe headache, sensitivity to sound, sensitivity to light",3,Migraine,1
+female,"sensitivity to sound, nausea, severe headache, sensitivity to light",4,Migraine,1
+female,"sensitivity to light, nausea, sensitivity to sound, severe headache",4,Migraine,1
+female,"severe headache, sensitivity to sound, sensitivity to light, nausea",4,Migraine,1
+male,"sensitivity to sound, nausea",2,Migraine,0
+male,"severe headache, sensitivity to sound",2,Migraine,0
+female,"sensitivity to sound, nausea",2,Migraine,1
+female,"sensitivity to sound, sensitivity to light",2,Migraine,1
+male,"sensitivity to light, sensitivity to sound, severe headache, nausea",4,Migraine,0
+male,"sensitivity to sound, sensitivity to light, severe headache, nausea",4,Migraine,0
+female,"sensitivity to light, severe headache, sensitivity to sound, nausea",4,Migraine,1
+female,"nausea, sensitivity to light, sensitivity to sound",3,Migraine,1
+male,"sensitivity to light, severe headache",2,Migraine,0
+female,"sensitivity to light, sensitivity to sound, nausea",3,Migraine,1
+female,"nausea, sensitivity to light",2,Migraine,1
+male,"severe headache, nausea",2,Migraine,0
+female,"sensitivity to sound, severe headache",2,Migraine,1
+female,"sensitivity to light, nausea, severe headache",3,Migraine,1
+male,"sensitivity to sound, nausea, severe headache",3,Migraine,0
+male,"severe headache, sensitivity to sound, nausea",3,Migraine,0
+female,"nausea, sensitivity to light",2,Migraine,1
+male,"sensitivity to sound, sensitivity to light, severe headache",3,Migraine,0
+female,"sensitivity to sound, sensitivity to light, severe headache, nausea",4,Migraine,1
+female,"severe headache, sensitivity to sound",2,Migraine,1
+female,"severe headache, sensitivity to sound, nausea",3,Migraine,1
+female,"sensitivity to light, nausea, severe headache, sensitivity to sound",4,Migraine,1
+female,"sensitivity to light, nausea, sensitivity to sound",3,Migraine,1
+male,"nausea, sensitivity to sound",2,Migraine,0
+female,"sensitivity to sound, severe headache, nausea",3,Migraine,1
+male,"sensitivity to light, severe headache, nausea",3,Migraine,0
+male,"severe headache, sensitivity to light, nausea, sensitivity to sound",4,Migraine,0
+male,"severe headache, nausea, sensitivity to light, sensitivity to sound",4,Migraine,0
+female,"sensitivity to light, severe headache, nausea, sensitivity to sound",4,Migraine,1
+female,"severe headache, nausea, sensitivity to sound",3,Migraine,1
+male,"sensitivity to sound, severe headache",2,Migraine,0
+male,"sensitivity to light, sensitivity to sound, severe headache, nausea",4,Migraine,0
+male,"nausea, severe headache, sensitivity to sound",3,Migraine,0
+female,"nausea, sensitivity to light, sensitivity to sound",3,Migraine,1
+female,"nausea, sensitivity to light, sensitivity to sound, severe headache",4,Migraine,1
+female,"sensitivity to sound, nausea, sensitivity to light, severe headache",4,Migraine,1
+male,"nausea, sensitivity to light",2,Migraine,0
+male,"diarrhea, stomach pain",2,Stomach Flu,0
+female,"nausea, vomiting, diarrhea",3,Stomach Flu,1
+female,"stomach pain, vomiting",2,Stomach Flu,1
+female,"nausea, stomach pain, vomiting, diarrhea",4,Stomach Flu,1
+male,"vomiting, stomach pain, diarrhea, fever",4,Stomach Flu,0
+female,"vomiting, stomach pain, fever",3,Stomach Flu,1
+female,"fever, vomiting, diarrhea, stomach pain",4,Stomach Flu,1
+female,"stomach pain, fever",2,Stomach Flu,1
+male,"vomiting, diarrhea, fever",3,Stomach Flu,0
+male,"nausea, stomach pain, fever",3,Stomach Flu,0
+female,"stomach pain, diarrhea, fever, nausea",4,Stomach Flu,1
+male,"vomiting, nausea",2,Stomach Flu,0
+female,"fever, stomach pain, diarrhea, nausea",4,Stomach Flu,1
+male,"vomiting, stomach pain",2,Stomach Flu,0
+male,"stomach pain, nausea, vomiting",3,Stomach Flu,0
+female,"fever, diarrhea, vomiting, nausea",4,Stomach Flu,1
+female,"vomiting, diarrhea, fever",3,Stomach Flu,1
+female,"vomiting, stomach pain, diarrhea, nausea",4,Stomach Flu,1
+female,"vomiting, stomach pain",2,Stomach Flu,1
+female,"nausea, stomach pain",2,Stomach Flu,1
+male,"stomach pain, fever, nausea, diarrhea",4,Stomach Flu,0
+male,"vomiting, diarrhea, fever",3,Stomach Flu,0
+female,"vomiting, nausea",2,Stomach Flu,1
+male,"vomiting, diarrhea",2,Stomach Flu,0
+female,"fever, vomiting, nausea",3,Stomach Flu,1
+female,"fever, nausea",2,Stomach Flu,1
+male,"fever, vomiting, nausea",3,Stomach Flu,0
+male,"diarrhea, nausea",2,Stomach Flu,0
+female,"vomiting, nausea, stomach pain",3,Stomach Flu,1
+male,"stomach pain, fever",2,Stomach Flu,0
+male,"stomach pain, fever",2,Stomach Flu,0
+female,"fever, diarrhea, vomiting, stomach pain",4,Stomach Flu,1
+female,"stomach pain, vomiting, diarrhea, nausea",4,Stomach Flu,1
+male,"nausea, vomiting",2,Stomach Flu,0
+female,"diarrhea, fever, nausea, vomiting",4,Stomach Flu,1
+female,"diarrhea, fever, nausea",3,Stomach Flu,1
+male,"vomiting, fever",2,Stomach Flu,0
+female,"diarrhea, fever",2,Stomach Flu,1
+male,"fever, vomiting, diarrhea",3,Stomach Flu,0
+female,"diarrhea, nausea, stomach pain, fever",4,Stomach Flu,1
+female,"stomach pain, vomiting, diarrhea, fever",4,Stomach Flu,1
+female,"diarrhea, stomach pain, fever, vomiting",4,Stomach Flu,1
+female,"diarrhea, vomiting, fever",3,Stomach Flu,1
+female,"diarrhea, nausea",2,Stomach Flu,1
+male,"stomach pain, vomiting",2,Stomach Flu,0
+female,"fever, diarrhea, stomach pain, nausea",4,Stomach Flu,1
+female,"stomach pain, fever, vomiting, diarrhea",4,Stomach Flu,1
+male,"diarrhea, stomach pain, nausea, vomiting",4,Stomach Flu,0
+male,"stomach pain, nausea, fever",3,Stomach Flu,0
+male,"nausea, vomiting",2,Stomach Flu,0
+female,"vomiting, stomach pain, nausea",3,Stomach Flu,1
+female,"fever, vomiting, nausea, diarrhea",4,Stomach Flu,1
+male,"fever, nausea, vomiting",3,Stomach Flu,0
+male,"diarrhea, nausea, fever",3,Stomach Flu,0
+male,"fever, diarrhea, stomach pain, vomiting",4,Stomach Flu,0
+male,"stomach pain, diarrhea, vomiting",3,Stomach Flu,0
+female,"stomach pain, vomiting, fever",3,Stomach Flu,1
+male,"nausea, vomiting, diarrhea",3,Stomach Flu,0
+male,"stomach pain, nausea, vomiting, fever",4,Stomach Flu,0
+male,"vomiting, diarrhea, fever",3,Stomach Flu,0
+male,"diarrhea, stomach pain, vomiting",3,Stomach Flu,0
+male,"diarrhea, vomiting, fever",3,Stomach Flu,0
+male,"stomach pain, fever, vomiting, diarrhea",4,Stomach Flu,0
+male,"diarrhea, fever, nausea, vomiting",4,Stomach Flu,0
+female,"diarrhea, stomach pain",2,Stomach Flu,1
+male,"fever, nausea, stomach pain, vomiting",4,Stomach Flu,0
+male,"vomiting, diarrhea, stomach pain, nausea",4,Stomach Flu,0
+female,"diarrhea, fever",2,Stomach Flu,1
+female,"fever, nausea",2,Stomach Flu,1
+female,"fever, diarrhea, vomiting, stomach pain",4,Stomach Flu,1
+female,"nausea, diarrhea, stomach pain, vomiting",4,Stomach Flu,1
+female,"fever, stomach pain",2,Stomach Flu,1
+male,"diarrhea, vomiting",2,Stomach Flu,0
+female,"diarrhea, vomiting, fever",3,Stomach Flu,1
+male,"diarrhea, fever",2,Stomach Flu,0
+female,"diarrhea, vomiting, nausea, fever",4,Stomach Flu,1
+male,"stomach pain, vomiting",2,Stomach Flu,0
+male,"stomach pain, nausea, fever, vomiting",4,Stomach Flu,0
+male,"vomiting, stomach pain, nausea",3,Stomach Flu,0
+male,"nausea, fever",2,Stomach Flu,0
+female,"vomiting, nausea, stomach pain",3,Stomach Flu,1
+male,"diarrhea, stomach pain, vomiting, nausea",4,Stomach Flu,0
+female,"fever, diarrhea, nausea, vomiting",4,Stomach Flu,1
+male,"nausea, diarrhea, vomiting",3,Stomach Flu,0
+female,"fever, nausea, vomiting, diarrhea",4,Stomach Flu,1
+female,"fever, vomiting, nausea, stomach pain",4,Stomach Flu,1
+female,"nausea, fever, stomach pain",3,Stomach Flu,1
+female,"nausea, diarrhea, stomach pain, vomiting",4,Stomach Flu,1
+male,"vomiting, fever",2,Stomach Flu,0
+female,"nausea, stomach pain",2,Stomach Flu,1
+female,"vomiting, stomach pain, nausea",3,Stomach Flu,1
+female,"diarrhea, fever, stomach pain",3,Stomach Flu,1
+female,"vomiting, nausea, stomach pain, diarrhea",4,Stomach Flu,1
+female,"fever, stomach pain, vomiting",3,Stomach Flu,1
+female,"stomach pain, vomiting, nausea",3,Stomach Flu,1
+male,"vomiting, fever",2,Stomach Flu,0
+female,"diarrhea, nausea, fever, stomach pain",4,Stomach Flu,1
+female,"diarrhea, nausea, vomiting, fever",4,Stomach Flu,1
+male,"vomiting, stomach pain, fever, nausea",4,Stomach Flu,0
+male,"diarrhea, fever",2,Stomach Flu,0
+female,"headache, nasal congestion, loss of smell, facial pain",4,Sinusitis,1
+female,"headache, facial pain, loss of smell, cough",4,Sinusitis,1
+male,"headache, cough, loss of smell, nasal congestion",4,Sinusitis,0
+female,"loss of smell, facial pain, headache",3,Sinusitis,1
+female,"facial pain, nasal congestion, loss of smell",3,Sinusitis,1
+female,"facial pain, cough",2,Sinusitis,1
+female,"cough, loss of smell, nasal congestion",3,Sinusitis,1
+female,"headache, facial pain, nasal congestion, cough",4,Sinusitis,1
+male,"headache, cough",2,Sinusitis,0
+male,"cough, headache, facial pain",3,Sinusitis,0
+female,"loss of smell, cough, headache",3,Sinusitis,1
+female,"loss of smell, headache, facial pain, nasal congestion",4,Sinusitis,1
+male,"cough, headache, facial pain, loss of smell",4,Sinusitis,0
+male,"headache, facial pain, cough, nasal congestion",4,Sinusitis,0
+male,"loss of smell, nasal congestion",2,Sinusitis,0
+male,"nasal congestion, cough, loss of smell",3,Sinusitis,0
+female,"facial pain, cough",2,Sinusitis,1
+female,"nasal congestion, headache, facial pain, cough",4,Sinusitis,1
+male,"loss of smell, nasal congestion, headache, facial pain",4,Sinusitis,0
+female,"nasal congestion, cough, headache, loss of smell",4,Sinusitis,1
+female,"cough, loss of smell, nasal congestion",3,Sinusitis,1
+male,"headache, facial pain",2,Sinusitis,0
+female,"loss of smell, cough",2,Sinusitis,1
+male,"nasal congestion, loss of smell, facial pain, headache",4,Sinusitis,0
+female,"nasal congestion, headache, loss of smell",3,Sinusitis,1
+male,"loss of smell, nasal congestion, cough, facial pain",4,Sinusitis,0
+female,"loss of smell, nasal congestion",2,Sinusitis,1
+male,"facial pain, nasal congestion, headache",3,Sinusitis,0
+male,"loss of smell, cough, headache, nasal congestion",4,Sinusitis,0
+female,"loss of smell, cough",2,Sinusitis,1
+male,"nasal congestion, facial pain",2,Sinusitis,0
+male,"cough, headache",2,Sinusitis,0
+male,"cough, nasal congestion",2,Sinusitis,0
+male,"facial pain, cough",2,Sinusitis,0
+female,"loss of smell, nasal congestion, facial pain, cough",4,Sinusitis,1
+male,"loss of smell, facial pain, headache",3,Sinusitis,0
+male,"cough, headache",2,Sinusitis,0
+female,"headache, nasal congestion",2,Sinusitis,1
+female,"facial pain, cough, headache",3,Sinusitis,1
+female,"cough, loss of smell",2,Sinusitis,1
+female,"cough, loss of smell, nasal congestion",3,Sinusitis,1
+female,"loss of smell, cough, nasal congestion",3,Sinusitis,1
+female,"loss of smell, cough, facial pain, nasal congestion",4,Sinusitis,1
+female,"facial pain, headache, nasal congestion",3,Sinusitis,1
+female,"cough, nasal congestion",2,Sinusitis,1
+male,"nasal congestion, headache",2,Sinusitis,0
+female,"nasal congestion, cough",2,Sinusitis,1
+female,"loss of smell, facial pain, nasal congestion",3,Sinusitis,1
+male,"cough, headache",2,Sinusitis,0
+female,"nasal congestion, cough",2,Sinusitis,1
+male,"cough, nasal congestion, headache",3,Sinusitis,0
+male,"cough, headache",2,Sinusitis,0
+female,"headache, loss of smell",2,Sinusitis,1
+female,"nasal congestion, loss of smell, facial pain",3,Sinusitis,1
+female,"headache, nasal congestion, loss of smell",3,Sinusitis,1
+female,"facial pain, nasal congestion, cough, headache",4,Sinusitis,1
+male,"nasal congestion, headache, facial pain, cough",4,Sinusitis,0
+male,"nasal congestion, cough, headache, loss of smell",4,Sinusitis,0
+male,"headache, cough, facial pain, loss of smell",4,Sinusitis,0
+female,"cough, facial pain",2,Sinusitis,1
+male,"nasal congestion, cough, facial pain",3,Sinusitis,0
+female,"loss of smell, nasal congestion, cough",3,Sinusitis,1
+male,"nasal congestion, headache",2,Sinusitis,0
+male,"cough, headache, nasal congestion, facial pain",4,Sinusitis,0
+female,"headache, cough",2,Sinusitis,1
+male,"nasal congestion, facial pain, cough, headache",4,Sinusitis,0
+female,"headache, cough, nasal congestion, facial pain",4,Sinusitis,1
+male,"cough, headache, loss of smell, facial pain",4,Sinusitis,0
+female,"headache, cough",2,Sinusitis,1
+female,"facial pain, cough",2,Sinusitis,1
+female,"cough, nasal congestion, facial pain, loss of smell",4,Sinusitis,1
+male,"loss of smell, headache, nasal congestion",3,Sinusitis,0
+female,"nasal congestion, facial pain, headache, loss of smell",4,Sinusitis,1
+female,"nasal congestion, headache, cough",3,Sinusitis,1
+female,"cough, loss of smell",2,Sinusitis,1
+female,"cough, facial pain, nasal congestion, loss of smell",4,Sinusitis,1
+female,"headache, loss of smell",2,Sinusitis,1
+female,"cough, headache",2,Sinusitis,1
+female,"headache, cough",2,Sinusitis,1
+male,"cough, headache",2,Sinusitis,0
+female,"headache, cough, facial pain, nasal congestion",4,Sinusitis,1
+female,"cough, headache",2,Sinusitis,1
+female,"loss of smell, facial pain",2,Sinusitis,1
+female,"facial pain, cough, loss of smell",3,Sinusitis,1
+male,"facial pain, nasal congestion, headache",3,Sinusitis,0
+female,"nasal congestion, headache",2,Sinusitis,1
+female,"cough, loss of smell, facial pain",3,Sinusitis,1
+male,"cough, loss of smell, facial pain, nasal congestion",4,Sinusitis,0
+male,"headache, cough",2,Sinusitis,0
+female,"loss of smell, cough",2,Sinusitis,1
+female,"facial pain, cough",2,Sinusitis,1
+female,"nasal congestion, facial pain, loss of smell",3,Sinusitis,1
+male,"loss of smell, cough, nasal congestion",3,Sinusitis,0
+male,"cough, headache",2,Sinusitis,0
+female,"headache, facial pain, cough",3,Sinusitis,1
+female,"facial pain, loss of smell",2,Sinusitis,1
+male,"cough, headache, nasal congestion",3,Sinusitis,0
+male,"facial pain, loss of smell",2,Sinusitis,0
+male,"nasal congestion, facial pain, cough, loss of smell",4,Sinusitis,0
+male,"headache, facial pain",2,Sinusitis,0
+male,"mucus production, chest discomfort, shortness of breath",3,Bronchitis,0
+female,"chest discomfort, fatigue, cough, mucus production",4,Bronchitis,1
+female,"mucus production, fatigue, shortness of breath, chest discomfort",4,Bronchitis,1
+male,"cough, chest discomfort, fatigue, shortness of breath",4,Bronchitis,0
+male,"chest discomfort, mucus production, fatigue, cough",4,Bronchitis,0
+male,"cough, fatigue, mucus production, chest discomfort",4,Bronchitis,0
+female,"cough, shortness of breath, chest discomfort, fatigue",4,Bronchitis,1
+male,"chest discomfort, shortness of breath",2,Bronchitis,0
+male,"cough, fatigue, mucus production",3,Bronchitis,0
+male,"chest discomfort, shortness of breath, fatigue, cough",4,Bronchitis,0
+male,"shortness of breath, mucus production, cough, fatigue",4,Bronchitis,0
+female,"cough, chest discomfort, mucus production, fatigue",4,Bronchitis,1
+female,"chest discomfort, shortness of breath, fatigue",3,Bronchitis,1
+male,"shortness of breath, chest discomfort, cough, fatigue",4,Bronchitis,0
+female,"cough, fatigue, shortness of breath",3,Bronchitis,1
+male,"cough, mucus production, chest discomfort",3,Bronchitis,0
+female,"chest discomfort, mucus production",2,Bronchitis,1
+female,"mucus production, cough, shortness of breath, chest discomfort",4,Bronchitis,1
+female,"chest discomfort, mucus production",2,Bronchitis,1
+male,"chest discomfort, shortness of breath, mucus production, fatigue",4,Bronchitis,0
+male,"mucus production, cough",2,Bronchitis,0
+male,"fatigue, cough, mucus production",3,Bronchitis,0
+male,"chest discomfort, mucus production, cough",3,Bronchitis,0
+male,"mucus production, fatigue",2,Bronchitis,0
+female,"fatigue, chest discomfort",2,Bronchitis,1
+female,"cough, shortness of breath, mucus production, fatigue",4,Bronchitis,1
+female,"shortness of breath, fatigue, mucus production",3,Bronchitis,1
+female,"chest discomfort, fatigue, mucus production",3,Bronchitis,1
+male,"shortness of breath, fatigue, chest discomfort",3,Bronchitis,0
+female,"fatigue, shortness of breath",2,Bronchitis,1
+female,"fatigue, shortness of breath, cough",3,Bronchitis,1
+female,"cough, shortness of breath, chest discomfort",3,Bronchitis,1
+female,"fatigue, chest discomfort",2,Bronchitis,1
+female,"chest discomfort, mucus production, fatigue",3,Bronchitis,1
+female,"shortness of breath, chest discomfort",2,Bronchitis,1
+female,"mucus production, fatigue, cough, chest discomfort",4,Bronchitis,1
+male,"cough, shortness of breath, fatigue, chest discomfort",4,Bronchitis,0
+female,"fatigue, cough",2,Bronchitis,1
+female,"chest discomfort, fatigue",2,Bronchitis,1
+male,"cough, mucus production",2,Bronchitis,0
+male,"cough, fatigue",2,Bronchitis,0
+male,"fatigue, mucus production, chest discomfort, cough",4,Bronchitis,0
+male,"chest discomfort, shortness of breath",2,Bronchitis,0
+female,"mucus production, shortness of breath",2,Bronchitis,1
+male,"shortness of breath, chest discomfort, fatigue",3,Bronchitis,0
+male,"chest discomfort, fatigue",2,Bronchitis,0
+male,"chest discomfort, cough",2,Bronchitis,0
+female,"fatigue, chest discomfort",2,Bronchitis,1
+female,"shortness of breath, cough",2,Bronchitis,1
+female,"shortness of breath, cough",2,Bronchitis,1
+male,"chest discomfort, cough, mucus production",3,Bronchitis,0
+female,"mucus production, shortness of breath",2,Bronchitis,1
+female,"cough, chest discomfort",2,Bronchitis,1
+female,"shortness of breath, chest discomfort, mucus production, cough",4,Bronchitis,1
+male,"fatigue, cough, chest discomfort",3,Bronchitis,0
+female,"chest discomfort, fatigue, shortness of breath, cough",4,Bronchitis,1
+male,"cough, shortness of breath",2,Bronchitis,0
+female,"mucus production, cough",2,Bronchitis,1
+male,"fatigue, mucus production, chest discomfort, cough",4,Bronchitis,0
+female,"cough, fatigue",2,Bronchitis,1
+male,"chest discomfort, cough, fatigue, mucus production",4,Bronchitis,0
+male,"cough, mucus production",2,Bronchitis,0
+female,"mucus production, shortness of breath",2,Bronchitis,1
+female,"chest discomfort, mucus production",2,Bronchitis,1
+female,"cough, chest discomfort, fatigue, shortness of breath",4,Bronchitis,1
+female,"cough, mucus production, shortness of breath, fatigue",4,Bronchitis,1
+male,"shortness of breath, mucus production",2,Bronchitis,0
+female,"shortness of breath, chest discomfort",2,Bronchitis,1
+female,"shortness of breath, mucus production, cough, chest discomfort",4,Bronchitis,1
+female,"fatigue, shortness of breath, mucus production",3,Bronchitis,1
+female,"mucus production, chest discomfort, fatigue, cough",4,Bronchitis,1
+female,"fatigue, mucus production, chest discomfort",3,Bronchitis,1
+male,"chest discomfort, fatigue, shortness of breath",3,Bronchitis,0
+female,"mucus production, cough, fatigue",3,Bronchitis,1
+female,"chest discomfort, shortness of breath",2,Bronchitis,1
+female,"cough, chest discomfort, fatigue, shortness of breath",4,Bronchitis,1
+male,"shortness of breath, mucus production, cough, fatigue",4,Bronchitis,0
+female,"cough, shortness of breath, mucus production, chest discomfort",4,Bronchitis,1
+female,"shortness of breath, cough, chest discomfort, mucus production",4,Bronchitis,1
+male,"mucus production, shortness of breath, chest discomfort",3,Bronchitis,0
+male,"mucus production, shortness of breath, cough, fatigue",4,Bronchitis,0
+male,"fatigue, mucus production, cough",3,Bronchitis,0
+male,"cough, shortness of breath, chest discomfort",3,Bronchitis,0
+female,"cough, fatigue",2,Bronchitis,1
+female,"mucus production, chest discomfort",2,Bronchitis,1
+female,"chest discomfort, shortness of breath",2,Bronchitis,1
+female,"fatigue, chest discomfort, shortness of breath, cough",4,Bronchitis,1
+male,"cough, mucus production, fatigue",3,Bronchitis,0
+female,"fatigue, mucus production",2,Bronchitis,1
+male,"shortness of breath, mucus production, fatigue",3,Bronchitis,0
+female,"shortness of breath, cough",2,Bronchitis,1
+male,"mucus production, fatigue, cough, chest discomfort",4,Bronchitis,0
+male,"mucus production, fatigue, chest discomfort, cough",4,Bronchitis,0
+male,"chest discomfort, fatigue, mucus production, shortness of breath",4,Bronchitis,0
+male,"fatigue, shortness of breath, chest discomfort, cough",4,Bronchitis,0
+female,"shortness of breath, chest discomfort, cough",3,Bronchitis,1
+male,"fatigue, mucus production, shortness of breath",3,Bronchitis,0
+female,"cough, mucus production",2,Bronchitis,1
+male,"chest discomfort, mucus production, fatigue",3,Bronchitis,0
+female,"chest discomfort, shortness of breath, cough, mucus production",4,Bronchitis,1
+male,"fever, chills, difficulty breathing, chest pain",4,Pneumonia,0
+male,"fever, cough with phlegm, chills, chest pain",4,Pneumonia,0
+male,"fever, cough with phlegm, chills",3,Pneumonia,0
+male,"chills, cough with phlegm",2,Pneumonia,0
+male,"difficulty breathing, chest pain",2,Pneumonia,0
+male,"cough with phlegm, chest pain, chills, fever",4,Pneumonia,0
+female,"chills, cough with phlegm",2,Pneumonia,1
+female,"chest pain, cough with phlegm",2,Pneumonia,1
+female,"difficulty breathing, chills, cough with phlegm, fever",4,Pneumonia,1
+female,"chills, difficulty breathing, cough with phlegm, fever",4,Pneumonia,1
+male,"difficulty breathing, cough with phlegm, chest pain",3,Pneumonia,0
+male,"chest pain, fever, cough with phlegm, chills",4,Pneumonia,0
+female,"difficulty breathing, chest pain, chills, cough with phlegm",4,Pneumonia,1
+female,"difficulty breathing, fever, cough with phlegm, chills",4,Pneumonia,1
+female,"cough with phlegm, fever",2,Pneumonia,1
+female,"fever, chest pain, chills",3,Pneumonia,1
+female,"fever, chills, difficulty breathing",3,Pneumonia,1
+female,"cough with phlegm, fever",2,Pneumonia,1
+male,"fever, chills, cough with phlegm",3,Pneumonia,0
+female,"difficulty breathing, chest pain, cough with phlegm, chills",4,Pneumonia,1
+female,"cough with phlegm, chills, fever",3,Pneumonia,1
+male,"chills, chest pain",2,Pneumonia,0
+male,"difficulty breathing, fever, chest pain",3,Pneumonia,0
+female,"cough with phlegm, difficulty breathing, chills",3,Pneumonia,1
+female,"difficulty breathing, chills, chest pain",3,Pneumonia,1
+male,"chest pain, chills, difficulty breathing",3,Pneumonia,0
+female,"chest pain, chills",2,Pneumonia,1
+female,"cough with phlegm, chest pain, difficulty breathing, chills",4,Pneumonia,1
+male,"chills, chest pain, difficulty breathing",3,Pneumonia,0
+male,"fever, chest pain, cough with phlegm",3,Pneumonia,0
+male,"cough with phlegm, fever, difficulty breathing, chills",4,Pneumonia,0
+female,"cough with phlegm, difficulty breathing, chills",3,Pneumonia,1
+female,"cough with phlegm, fever, difficulty breathing, chest pain",4,Pneumonia,1
+female,"cough with phlegm, chills, difficulty breathing, chest pain",4,Pneumonia,1
+female,"fever, cough with phlegm",2,Pneumonia,1
+female,"cough with phlegm, difficulty breathing, chills",3,Pneumonia,1
+male,"cough with phlegm, difficulty breathing, chest pain",3,Pneumonia,0
+male,"cough with phlegm, difficulty breathing, chills",3,Pneumonia,0
+male,"cough with phlegm, difficulty breathing, chills",3,Pneumonia,0
+male,"chest pain, fever, cough with phlegm, chills",4,Pneumonia,0
+female,"chills, difficulty breathing",2,Pneumonia,1
+male,"cough with phlegm, chills, chest pain",3,Pneumonia,0
+male,"chest pain, fever, cough with phlegm",3,Pneumonia,0
+female,"cough with phlegm, fever, chest pain, chills",4,Pneumonia,1
+male,"chills, chest pain, difficulty breathing, fever",4,Pneumonia,0
+male,"difficulty breathing, cough with phlegm",2,Pneumonia,0
+male,"chills, cough with phlegm, fever",3,Pneumonia,0
+male,"chills, chest pain",2,Pneumonia,0
+female,"difficulty breathing, chills, fever, cough with phlegm",4,Pneumonia,1
+female,"chest pain, cough with phlegm, chills, difficulty breathing",4,Pneumonia,1
+female,"fever, chest pain",2,Pneumonia,1
+female,"fever, cough with phlegm, chest pain",3,Pneumonia,1
+male,"chest pain, difficulty breathing, cough with phlegm",3,Pneumonia,0
+male,"chest pain, fever",2,Pneumonia,0
+male,"cough with phlegm, chest pain",2,Pneumonia,0
+female,"cough with phlegm, difficulty breathing",2,Pneumonia,1
+male,"chest pain, fever",2,Pneumonia,0
+female,"cough with phlegm, chills",2,Pneumonia,1
+female,"cough with phlegm, chills, chest pain",3,Pneumonia,1
+male,"chills, chest pain, fever",3,Pneumonia,0
+female,"cough with phlegm, difficulty breathing, fever",3,Pneumonia,1
+male,"chills, difficulty breathing",2,Pneumonia,0
+male,"fever, chest pain",2,Pneumonia,0
+female,"difficulty breathing, fever, chills",3,Pneumonia,1
+female,"chest pain, difficulty breathing",2,Pneumonia,1
+male,"difficulty breathing, chills, fever, chest pain",4,Pneumonia,0
+female,"chest pain, fever, cough with phlegm, difficulty breathing",4,Pneumonia,1
+female,"fever, difficulty breathing, cough with phlegm, chest pain",4,Pneumonia,1
+male,"chills, fever",2,Pneumonia,0
+female,"cough with phlegm, chills, fever, difficulty breathing",4,Pneumonia,1
+female,"chills, difficulty breathing",2,Pneumonia,1
+female,"chills, difficulty breathing, fever",3,Pneumonia,1
+female,"chills, fever, chest pain, cough with phlegm",4,Pneumonia,1
+male,"chest pain, fever, chills",3,Pneumonia,0
+female,"difficulty breathing, chills, chest pain, cough with phlegm",4,Pneumonia,1
+male,"chills, chest pain, fever, difficulty breathing",4,Pneumonia,0
+female,"chest pain, difficulty breathing, fever, cough with phlegm",4,Pneumonia,1
+male,"cough with phlegm, chest pain",2,Pneumonia,0
+male,"chest pain, difficulty breathing, chills, cough with phlegm",4,Pneumonia,0
+male,"difficulty breathing, fever",2,Pneumonia,0
+female,"difficulty breathing, chest pain",2,Pneumonia,1
+male,"chest pain, difficulty breathing, cough with phlegm",3,Pneumonia,0
+female,"chest pain, difficulty breathing",2,Pneumonia,1
+female,"cough with phlegm, chills",2,Pneumonia,1
+male,"chest pain, fever, chills, difficulty breathing",4,Pneumonia,0
+male,"difficulty breathing, fever, chest pain",3,Pneumonia,0
+male,"fever, difficulty breathing, chills, chest pain",4,Pneumonia,0
+male,"cough with phlegm, chest pain, fever, chills",4,Pneumonia,0
+female,"chest pain, fever",2,Pneumonia,1
+female,"chest pain, fever",2,Pneumonia,1
+female,"chest pain, fever, difficulty breathing",3,Pneumonia,1
+male,"chills, difficulty breathing, fever",3,Pneumonia,0
+female,"chest pain, difficulty breathing, cough with phlegm",3,Pneumonia,1
+male,"chest pain, cough with phlegm, fever",3,Pneumonia,0
+male,"difficulty breathing, chills, cough with phlegm",3,Pneumonia,0
+female,"chest pain, fever",2,Pneumonia,1
+female,"difficulty breathing, chills, chest pain, fever",4,Pneumonia,1
+male,"chest pain, difficulty breathing, fever, cough with phlegm",4,Pneumonia,0
+male,"difficulty breathing, cough with phlegm, chest pain",3,Pneumonia,0
+female,"chest pain, fever, chills",3,Pneumonia,1
+female,"wheezing, chest tightness, shortness of breath, coughing",4,Asthma,1
+female,"shortness of breath, wheezing, chest tightness",3,Asthma,1
+female,"wheezing, shortness of breath, coughing, chest tightness",4,Asthma,1
+male,"shortness of breath, coughing, wheezing",3,Asthma,0
+female,"coughing, shortness of breath",2,Asthma,1
+female,"shortness of breath, coughing",2,Asthma,1
+male,"chest tightness, shortness of breath, wheezing",3,Asthma,0
+male,"chest tightness, coughing",2,Asthma,0
+male,"wheezing, chest tightness, coughing",3,Asthma,0
+female,"wheezing, coughing, shortness of breath",3,Asthma,1
+female,"shortness of breath, coughing, wheezing, chest tightness",4,Asthma,1
+male,"coughing, wheezing, chest tightness",3,Asthma,0
+female,"chest tightness, coughing",2,Asthma,1
+female,"shortness of breath, chest tightness",2,Asthma,1
+female,"chest tightness, coughing, shortness of breath, wheezing",4,Asthma,1
+female,"chest tightness, coughing, shortness of breath, wheezing",4,Asthma,1
+female,"coughing, chest tightness, shortness of breath, wheezing",4,Asthma,1
+male,"chest tightness, shortness of breath",2,Asthma,0
+female,"shortness of breath, coughing, wheezing",3,Asthma,1
+female,"wheezing, coughing",2,Asthma,1
+female,"chest tightness, wheezing, shortness of breath",3,Asthma,1
+male,"wheezing, coughing",2,Asthma,0
+female,"coughing, shortness of breath, chest tightness, wheezing",4,Asthma,1
+female,"chest tightness, coughing",2,Asthma,1
+female,"chest tightness, wheezing, shortness of breath, coughing",4,Asthma,1
+male,"wheezing, coughing, shortness of breath",3,Asthma,0
+female,"coughing, shortness of breath",2,Asthma,1
+female,"wheezing, chest tightness, coughing, shortness of breath",4,Asthma,1
+female,"wheezing, shortness of breath, chest tightness",3,Asthma,1
+female,"coughing, wheezing, chest tightness, shortness of breath",4,Asthma,1
+female,"shortness of breath, coughing, wheezing, chest tightness",4,Asthma,1
+female,"wheezing, chest tightness, shortness of breath",3,Asthma,1
+male,"chest tightness, wheezing",2,Asthma,0
+female,"coughing, chest tightness, wheezing, shortness of breath",4,Asthma,1
+male,"chest tightness, shortness of breath",2,Asthma,0
+female,"chest tightness, wheezing, coughing",3,Asthma,1
+male,"shortness of breath, chest tightness, coughing, wheezing",4,Asthma,0
+female,"coughing, shortness of breath",2,Asthma,1
+female,"wheezing, shortness of breath, chest tightness",3,Asthma,1
+female,"wheezing, coughing, chest tightness, shortness of breath",4,Asthma,1
+male,"shortness of breath, wheezing",2,Asthma,0
+female,"shortness of breath, chest tightness",2,Asthma,1
+male,"shortness of breath, coughing, wheezing",3,Asthma,0
+female,"wheezing, chest tightness, shortness of breath",3,Asthma,1
+female,"shortness of breath, wheezing, coughing, chest tightness",4,Asthma,1
+male,"chest tightness, coughing",2,Asthma,0
+male,"shortness of breath, chest tightness, coughing",3,Asthma,0
+female,"chest tightness, shortness of breath",2,Asthma,1
+female,"wheezing, coughing",2,Asthma,1
+female,"coughing, wheezing",2,Asthma,1
+female,"coughing, wheezing",2,Asthma,1
+male,"shortness of breath, wheezing, coughing, chest tightness",4,Asthma,0
+male,"wheezing, chest tightness, coughing, shortness of breath",4,Asthma,0
+female,"coughing, chest tightness",2,Asthma,1
+male,"shortness of breath, chest tightness, wheezing",3,Asthma,0
+female,"wheezing, chest tightness, shortness of breath",3,Asthma,1
+male,"coughing, chest tightness, wheezing",3,Asthma,0
+female,"chest tightness, coughing, shortness of breath, wheezing",4,Asthma,1
+female,"coughing, chest tightness, wheezing",3,Asthma,1
+female,"shortness of breath, chest tightness, wheezing",3,Asthma,1
+female,"shortness of breath, coughing",2,Asthma,1
+male,"coughing, wheezing, shortness of breath",3,Asthma,0
+male,"shortness of breath, chest tightness, coughing",3,Asthma,0
+female,"coughing, chest tightness",2,Asthma,1
+male,"coughing, chest tightness, shortness of breath",3,Asthma,0
+male,"chest tightness, wheezing, shortness of breath",3,Asthma,0
+female,"wheezing, coughing, shortness of breath",3,Asthma,1
+female,"coughing, shortness of breath, wheezing",3,Asthma,1
+male,"chest tightness, wheezing",2,Asthma,0
+male,"chest tightness, coughing, wheezing, shortness of breath",4,Asthma,0
+female,"wheezing, shortness of breath, coughing",3,Asthma,1
+female,"shortness of breath, coughing, wheezing, chest tightness",4,Asthma,1
+female,"chest tightness, coughing",2,Asthma,1
+female,"chest tightness, shortness of breath, coughing",3,Asthma,1
+male,"wheezing, shortness of breath",2,Asthma,0
+female,"shortness of breath, chest tightness",2,Asthma,1
+male,"chest tightness, shortness of breath, wheezing",3,Asthma,0
+female,"wheezing, coughing",2,Asthma,1
+male,"chest tightness, wheezing, shortness of breath, coughing",4,Asthma,0
+female,"wheezing, chest tightness, coughing",3,Asthma,1
+female,"chest tightness, wheezing",2,Asthma,1
+female,"coughing, chest tightness",2,Asthma,1
+male,"shortness of breath, chest tightness, wheezing, coughing",4,Asthma,0
+female,"chest tightness, wheezing, coughing",3,Asthma,1
+female,"wheezing, chest tightness, shortness of breath, coughing",4,Asthma,1
+female,"wheezing, shortness of breath, chest tightness, coughing",4,Asthma,1
+male,"chest tightness, shortness of breath, wheezing, coughing",4,Asthma,0
+female,"wheezing, chest tightness, coughing, shortness of breath",4,Asthma,1
+male,"shortness of breath, wheezing, chest tightness",3,Asthma,0
+female,"chest tightness, wheezing, coughing",3,Asthma,1
+female,"coughing, chest tightness",2,Asthma,1
+female,"chest tightness, coughing, wheezing",3,Asthma,1
+male,"chest tightness, shortness of breath",2,Asthma,0
+female,"coughing, wheezing, chest tightness, shortness of breath",4,Asthma,1
+female,"chest tightness, wheezing, shortness of breath",3,Asthma,1
+female,"coughing, chest tightness, shortness of breath, wheezing",4,Asthma,1
+male,"shortness of breath, wheezing, chest tightness",3,Asthma,0
+female,"chest tightness, shortness of breath, wheezing",3,Asthma,1
+female,"wheezing, chest tightness, shortness of breath",3,Asthma,1
+male,"wheezing, shortness of breath",2,Asthma,0
+male,"pelvic pain, frequent urination",2,Urinary Tract Infection,0
+female,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,1
+female,"frequent urination, pelvic pain",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+female,"frequent urination, burning sensation when urinating, pelvic pain",3,Urinary Tract Infection,1
+male,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,0
+female,"frequent urination, pelvic pain",2,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+male,"frequent urination, pelvic pain, burning sensation when urinating",3,Urinary Tract Infection,0
+female,"burning sensation when urinating, frequent urination",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain, frequent urination",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"frequent urination, pelvic pain, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination",2,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"frequent urination, burning sensation when urinating, pelvic pain",3,Urinary Tract Infection,1
+female,"frequent urination, burning sensation when urinating, pelvic pain",3,Urinary Tract Infection,1
+male,"pelvic pain, frequent urination",2,Urinary Tract Infection,0
+male,"frequent urination, burning sensation when urinating",2,Urinary Tract Infection,0
+male,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,0
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+male,"frequent urination, pelvic pain",2,Urinary Tract Infection,0
+female,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,1
+male,"pelvic pain, frequent urination",2,Urinary Tract Infection,0
+female,"pelvic pain, frequent urination",2,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+female,"frequent urination, pelvic pain, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"frequent urination, pelvic pain",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain, frequent urination",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+female,"frequent urination, burning sensation when urinating",2,Urinary Tract Infection,1
+male,"frequent urination, burning sensation when urinating",2,Urinary Tract Infection,0
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"frequent urination, burning sensation when urinating, pelvic pain",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,1
+male,"pelvic pain, frequent urination",2,Urinary Tract Infection,0
+male,"frequent urination, burning sensation when urinating, pelvic pain",3,Urinary Tract Infection,0
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain, frequent urination",3,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination",2,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+male,"frequent urination, burning sensation when urinating",2,Urinary Tract Infection,0
+female,"frequent urination, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"frequent urination, pelvic pain",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,1
+male,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,0
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination",2,Urinary Tract Infection,1
+male,"pelvic pain, burning sensation when urinating",2,Urinary Tract Infection,0
+female,"frequent urination, burning sensation when urinating, pelvic pain",3,Urinary Tract Infection,1
+female,"frequent urination, burning sensation when urinating",2,Urinary Tract Infection,1
+male,"burning sensation when urinating, pelvic pain, frequent urination",3,Urinary Tract Infection,0
+female,"frequent urination, burning sensation when urinating, pelvic pain",3,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+female,"frequent urination, pelvic pain",2,Urinary Tract Infection,1
+male,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,0
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination",2,Urinary Tract Infection,1
+female,"frequent urination, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"frequent urination, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"frequent urination, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"frequent urination, pelvic pain",2,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination, burning sensation when urinating",3,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"frequent urination, pelvic pain",2,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating, frequent urination",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain, frequent urination",3,Urinary Tract Infection,1
+female,"burning sensation when urinating, pelvic pain",2,Urinary Tract Infection,1
+female,"pelvic pain, frequent urination",2,Urinary Tract Infection,1
+female,"pelvic pain, burning sensation when urinating",2,Urinary Tract Infection,1
+female,"burning sensation when urinating, frequent urination, pelvic pain",3,Urinary Tract Infection,1
